@@ -39,6 +39,8 @@ E20 | Craer Page con datos vacios | Jaime Alonso
 
 En la wiki del repo se describen los pros y contras de las dos herramientas utilizadas. Estos deben ser coherentes con las características de las herramientas. [15 puntos]
 
+|Cypress|
+|------------------------------------------------------------------------------------------------------------------|
 | Pros                                         | Contras                                                           |
 |----------------------------------------------|--------------------------------------------------------------------|
 | Fácil de aprender y configurar               | Limitado a JavaScript                                             |
