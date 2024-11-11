@@ -38,13 +38,15 @@ E20 | Craer Page con datos vacios | Jaime Alonso
 ### Pros y contras de las dos herramientas utilizadas
 
 En la wiki del repo se describen los pros y contras de las dos herramientas utilizadas. Estos deben ser coherentes con las características de las herramientas. [15 puntos]
+
  **Kraken**
-|----------------------------------------|----------------------------------------|
-| **Pros**                               | **Contras**                            |
-| Multiplataforma (iOS, Android, Web)    | Complejidad en la configuración inicial |
-| Soporte para pruebas de dispositivos móviles | Requiere conocimientos de WebDriver    |
-| Compatible con múltiples lenguajes (JavaScript, Java, etc.) | Documentación menos extensa que Cypress |
-| Integración con Cucumber               | Ejecución más lenta que Cypress        |
-| Pruebas en aplicaciones híbridas       | Requiere configuración de Appium para móviles |
-                                                              |
+
+| **Pros**                                     | **Contras**                                                        |
+|----------------------------------------------|--------------------------------------------------------------------|
+| Multiplataforma (escritorio y móvil): Permite ejecutar pruebas tanto en dispositivos móviles como en navegadores de escritorio| Interfaz menos intuitiva, que hace mas lenta la depuración|
+| Soporte para múltiples lenguajes, en comparación con cypress kraken soporta JavaScrip, Python y Ruby  | Menos documentación y soporte para la comunidad |
+| Capacidad de pruebas en múltiples ventanas esta cualidad es útil en el caso de flujos que requieran la ejecución de multiples ventana | La instalación es compleja y presenta dificultades para ejecutarse correctamente en sistemas operativos Windows |
+|El soporte para el lenguaje Gherkin facilita la comprensión de las pruebas | Velocidad de ejecución más lenta                                   |
+
+
 
