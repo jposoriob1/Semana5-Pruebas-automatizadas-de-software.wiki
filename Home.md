@@ -55,6 +55,6 @@ E20 | Craer Page con datos vacios | Jaime Alonso
 |La interfaz de Cypress permite ver paso a paso cómo se ejecutan las pruebas y facilita el debugging al permitir revisar el estado de la aplicación en cada paso|Cypress actualmente tiene limitaciones para manejar pruebas en múltiples pestañas y no es apto para dispositivos móviles reales, simulados si |
 |Cuenta con una documentación amplia y soporte para la comunidad |Consume considerablemente recursos de maquina, aunque esto se puede optimizar deshabilitando funcionalidades de captura de video e imáganes, u optimizando el código para evitar pasos innecesarios|
 |Se ejecuta en tiempo real sobre el navegador, lo que reduce su tiempo de ejecución |No guarda un estado de la ejecución, por cual con cualquier cambio se vuelve a ejecutar la prueba desde el inicio|
-
+|Cuenta con soporte para navegadores populares | No cuenta con soporte para safari |
 
 
