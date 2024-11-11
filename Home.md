@@ -54,7 +54,7 @@ En la wiki del repo se describen los pros y contras de las dos herramientas util
 | **Pros**                                     | **Contras**                                                        |
 |----------------------------------------------|--------------------------------------------------------------------|
 |Cypress tiene una sintaxis amigable y una configuración simple, lo que facilita la curva de aprendizaje|Cypress solo soporta javaScript, por lo que si es necesario trabajar en otros lenguajes de programación,sería un inconveniente|
-||
+|La interfaz de Cypress permite ver paso a paso cómo se ejecutan las pruebas y facilita el debugging al permitir revisar el estado de la aplicación en cada paso|Cypress actualmente tiene limitaciones para manejar pruebas en múltiples pestañas y no es apto para dispositivos moviles reales, simulados si |
 
 
 
