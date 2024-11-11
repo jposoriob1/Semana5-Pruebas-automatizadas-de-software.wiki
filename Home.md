@@ -58,6 +58,6 @@ E20 | Craer Page con datos vacios | Jaime Alonso
 |Cuenta con una documentación amplia y soporte para la comunidad |Consume considerablemente recursos de maquina, aunque esto se puede optimizar deshabilitando funcionalidades de captura de video e imáganes, u optimizando el código para evitar pasos innecesarios|
 |Se ejecuta en tiempo real sobre el navegador, lo que reduce su tiempo de ejecución |No guarda un estado de la ejecución, por cual con cualquier cambio se vuelve a ejecutar la prueba desde el inicio|
 |Cuenta con soporte para navegadores populares | No cuenta con soporte para safari |
-|||
+
 
 
