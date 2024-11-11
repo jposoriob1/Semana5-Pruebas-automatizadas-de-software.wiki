@@ -44,7 +44,9 @@ E20 | Craer Page con datos vacios | Jaime Alonso
 | Multiplataforma (escritorio y móvil): Permite ejecutar pruebas tanto en dispositivos móviles como en navegadores de escritorio| Interfaz menos intuitiva, que hace mas lenta la depuración|
 | Soporte para múltiples lenguajes, en comparación con cypress kraken soporta JavaScrip, Python y Ruby  | Menos documentación y soporte para la comunidad, el mantenimiento de la aplicación no es constante|
 | Capacidad de pruebas en múltiples ventanas esta cualidad es útil en el caso de flujos que requieran la ejecución de múltiples ventana | La instalación es compleja y presenta dificultades para ejecutarse correctamente en sistemas operativos Windows |
-|El soporte para el lenguaje Gherkin facilita la comprensión  y elaboración de las pruebas | Velocidad de ejecución más lenta|
+|El lenguaje Gherkin como requisito para crear los feature, permite que las pruebas sean más legibles y comprensibles para todos los miembros del equipo| Velocidad de ejecución más lenta|
+|Kraken es una herramienta de código abierto, lo que permite a los equipos adoptarla sin costes adicionales y personalizarla según sus necesidades|Kraken es menos conocido, y tiene una comunidad mas pequeña|
+
 
 
 **Cypress**
@@ -56,5 +58,6 @@ E20 | Craer Page con datos vacios | Jaime Alonso
 |Cuenta con una documentación amplia y soporte para la comunidad |Consume considerablemente recursos de maquina, aunque esto se puede optimizar deshabilitando funcionalidades de captura de video e imáganes, u optimizando el código para evitar pasos innecesarios|
 |Se ejecuta en tiempo real sobre el navegador, lo que reduce su tiempo de ejecución |No guarda un estado de la ejecución, por cual con cualquier cambio se vuelve a ejecutar la prueba desde el inicio|
 |Cuenta con soporte para navegadores populares | No cuenta con soporte para safari |
+|||
 
 
