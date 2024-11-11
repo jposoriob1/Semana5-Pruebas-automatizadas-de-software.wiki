@@ -42,7 +42,7 @@ E20 | Craer Page con datos vacios | Jaime Alonso
 | **Pros**                                     | **Contras**                                                        |
 |----------------------------------------------|--------------------------------------------------------------------|
 | Multiplataforma (escritorio y móvil): Permite ejecutar pruebas tanto en dispositivos móviles como en navegadores de escritorio| Interfaz menos intuitiva, que hace mas lenta la depuración|
-| Soporte para múltiples lenguajes, en comparación con cypress kraken soporta JavaScrip, Python y Ruby  | Menos documentación y soporte para la comunidad |
+| Soporte para múltiples lenguajes, en comparación con cypress kraken soporta JavaScrip, Python y Ruby  | Menos documentación y soporte para la comunidad, el mantenimiento de la aplicación no es constante|
 | Capacidad de pruebas en múltiples ventanas esta cualidad es útil en el caso de flujos que requieran la ejecución de múltiples ventana | La instalación es compleja y presenta dificultades para ejecutarse correctamente en sistemas operativos Windows |
 |El soporte para el lenguaje Gherkin facilita la comprensión  y elaboración de las pruebas | Velocidad de ejecución más lenta|
 
